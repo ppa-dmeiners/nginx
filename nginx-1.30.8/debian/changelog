@@ -1,3 +1,9 @@
+nginx (1.30.8-1+ubuntu24.04.1+deb.meiners.net) noble; urgency=medium
+
+  * New upstream version 1.30.8
+
+ -- David Meiners <david@meiners.net>  Sat, 28 Nov 2026 07:15:14 +0000
+
 nginx (1.30.7-1+ubuntu24.04.1+deb.meiners.net) noble; urgency=medium
 
   * New upstream version 1.30.7
