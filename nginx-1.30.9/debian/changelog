@@ -1,4 +1,4 @@
-nginx (1.30.9-1+ubuntu26.04.1+deb.meiners.net) resolute; urgency=medium
+nginx (1.30.9-1+ubuntu24.04.1+deb.meiners.net) noble; urgency=medium
 
   * New upstream version 1.30.9
 
